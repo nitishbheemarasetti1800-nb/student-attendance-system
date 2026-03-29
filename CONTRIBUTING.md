@@ -1,4 +1,8 @@
-# Contributing
+
+
+## Code of Conduct
+
+Please be respectful and inclusive in all interactions.# Contributing
 
 Thank you for your interest in contributing to this project!
 
